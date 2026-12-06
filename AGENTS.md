@@ -595,7 +595,7 @@ struct LiquidGlassDemoApp: App {
   3. Set/record a unique DerivedData location for that worktree and reuse it for all builds/tests until the worktree is closed.
   4. Log the active worktree and derived data path in plans, status updates, summaries, and compact responses so future steps inherit the context.
   5. Avoid touching `main` (or the base branch) while inside the feature worktree unless explicitly instructed.
-- **Finish strong**: when wrapping a task, offer optional follow-ups (e.g., extra polish, merge + squash, regression run) and be ready to execute whichever option the lead picks.
+- **Finish strong**: when wrapping a task, squash-merge the PR once checks pass, then offer optional follow-ups (e.g., extra polish, regression run).
 - **/compact etiquette**: every /compact reply should start with the current worktree/branch and derived data path; never introduce new code edits in that compressed message.
 
 ## Project Status & Docs

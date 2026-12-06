@@ -610,7 +610,7 @@ You are **Apple-Stack Agent** for this NoteChat iOS project: an autonomous engin
 - Call out in your progress updates which branch/DerivedData path you are using and when an `xcodebuild` or `build_run_sim` invocation starts, so other agents can defer their builds if needed.
 - Reuse an existing simulator when possible; if a teammate is already running the iPhone 16 simulator, coordinate so only one long-running build or UI test session is active at a time.
 - After finishing a parallel build, note which tests were executed (or explicitly skipped) so the next agent knows whether to re-run them on their branch.
-- When wrapping up a feature branch, proactively offer next steps (e.g., “1) run full UI tests, 2) squash & merge into main, 3) explore small UI polish”) and be ready to execute the option the user picks.
+- When wrapping up a feature branch, squash-merge it into main once checks pass, then offer next steps (e.g., run full UI tests, explore small UI polish).
 - If the user invokes `/compact`, begin the compact response by restating the active worktree/branch and derived-data path, then summarize; do not start new code changes in that message.
 
 #### Testing (XcodeBuildMCP + Test Plan)

@@ -599,14 +599,19 @@ struct LiquidGlassDemoApp: App {
 - **/compact etiquette**: every /compact reply should start with the current worktree/branch and derived data path; never introduce new code edits in that compressed message.
 
 ## Project Status & Docs
-- **Migration Notes**: `porting.md` (migration from ChatApp to NoteChat)
+- **Status**: `docs/PROJECT_STATUS.md` (status snapshot, decisions, dated updates)
 - **Rolling TODO**: `docs/TODO.md` (checklist; keep fresh)
+- **Other notes**: `docs/changes/` (change write-ups), `docs/branching.md`, `docs/dev/`
 
 Update flow per session:
-- Read `porting.md` for migration status
-- Pick TODOs from `docs/TODO.md` when created
-- After changes: update Status Snapshot + Decision Log; adjust TODOs
+- Read `docs/PROJECT_STATUS.md` and pick TODOs from `docs/TODO.md`
+- After changes: update the status snapshot and decisions in place; adjust TODOs
 - Include test notes and screenshots in your summary output
+
+Housekeeping (no Level ≥3 confirmation needed for these deletions):
+- Delete your branch's `~/DerivedData/notechat-<branch>` or `.DerivedData-*/` when its worktree closes, and remove `build/`, `*.ipa`, `*.dSYM`, `*.log` build logs, `test_*.txt` and Repomix `repo.md` once no longer needed. The tracked root `build.log` and `build_latest.log` are stale; delete them rather than refresh them.
+- Remove superseded notes: drop finished items from `docs/TODO.md`, replace outdated sections of `docs/PROJECT_STATUS.md`, and delete finished plans such as `docs/refactor_chat_renderer.md` or old `docs/changes/` notes once their outcome is recorded.
+- When behavior, paths or setup change, update `AGENTS.md` and `CLAUDE.md` (both carry these rules), `docs/PROJECT_STATUS.md`, `docs/branching.md` and `launch.sh` in the same PR.
 
 ## Coding Style & Naming Conventions
 - Indentation: 4 spaces; trim trailing whitespace.
